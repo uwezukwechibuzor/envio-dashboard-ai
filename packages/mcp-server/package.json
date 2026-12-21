@@ -28,7 +28,7 @@
     "@envio-dashboard-ai/core": "workspace:*",
     "@envio-dashboard-ai/hypersync": "workspace:*",
     "@envio-dashboard-ai/metrics": "workspace:*",
-    "@modelcontextprotocol/sdk": "^1.32.2",
+    "@modelcontextprotocol/sdk": "^1.32.3",
     "zod": "^4.6.7"
   },
   "devDependencies": {
